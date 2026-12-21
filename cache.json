@@ -265,7 +265,7 @@
     "fetched_at": "2026-12-22 07:24 MYT"
   },
   "sg_market": {
-    "source": "Frankfurter FX Backup + yfinance (Yahoo)",
+    "source": "yfinance (Yahoo)",
     "delayed": true,
     "items": [
       {
@@ -279,6 +279,16 @@
         "tag": "yfinance (^STI)"
       },
       {
+        "label": "SGD/USD",
+        "price": 0.7688404321670532,
+        "change": 8.273124694824219e-05,
+        "pct_change": 0.010761680416238229,
+        "unit": "USD",
+        "decimals": 4,
+        "as_of": "Close: 2026-12-21",
+        "tag": "yfinance (SGDUSD=X)"
+      },
+      {
         "label": "SGD/MYR",
         "price": 3.218600034713745,
         "change": 0.006181001663208008,
@@ -287,23 +297,13 @@
         "decimals": 4,
         "as_of": "Close: 2026-12-21",
         "tag": "yfinance (SGDMYR=X)"
-      },
-      {
-        "label": "SGD/USD",
-        "price": 0.76841,
-        "change": 0.000160000000000049,
-        "pct_change": 0.020826553856172988,
-        "unit": "USD",
-        "decimals": 4,
-        "as_of": "Ref date: 2026-12-21",
-        "tag": "BACKUP · FRANKFURTER"
       }
     ],
     "notes": [],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-22 07:24 MYT"
+    "fetched_at": "2026-12-22 07:55 MYT"
   },
   "sg_news": {
     "source": "10-Source SG Bank · Rule-Based",
