@@ -1713,7 +1713,7 @@ DASHBOARD_JS = """
       if (!workflowDone) {
         try {
           var runRes = await fetch(
-            "[https://api.github.com/repos/](https://api.github.com/repos/)" + repo + "/actions/workflows/update.yml/runs?event=workflow_dispatch&per_page=3&_=" + Date.now(),
+            "https://api.github.com/repos/" + repo + "/actions/workflows/update.yml/runs?event=workflow_dispatch&per_page=3&_=" + Date.now(),
             { headers: headers, cache: "no-store" }
           );
           if (runRes.ok) {
@@ -1782,7 +1782,7 @@ DASHBOARD_JS = """
     try {
       var startedMs = Date.now();
       var res = await fetch(
-        "[https://api.github.com/repos/](https://api.github.com/repos/)" + repo + "/actions/workflows/update.yml/dispatches",
+        "https://api.github.com/repos/" + repo + "/actions/workflows/update.yml/dispatches",
         {
           method: "POST",
           headers: {
