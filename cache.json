@@ -146,17 +146,6 @@
     "delayed": false,
     "items": [
       {
-        "title": "Box (BOX) Transitions from Legacy Content Vendor to High-Growth Enterprise AI Platform",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/box-box-transitions-legacy-content-150041820.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "summary": "TimesSquare Capital Management, an equity investment management company, released its Q3 2026 investor letter for “TimesSquare Small Cap Growth Fund.” The letter can be downloaded here. U.S. equity markets were mixed in Q3 2026, driven by the Federal Reserve’s tightening cycle, rising Treasury yield",
-        "ts": 1797865241.0,
-        "published_myt": "2026-12-21 23:00 MYT",
-        "previously_shown": false,
-        "score": 17.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
         "title": "Dollar falls as market awaits inflation data, minutes later this week",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
         "source": "Reuters",
@@ -165,39 +154,6 @@
         "published_myt": "2026-12-21 20:54 MYT",
         "previously_shown": true,
         "score": 17.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Illumina (ILMN): Raised 2026 Outlook and S&P 500 Inclusion Drive Top Q3 Contribution",
-        "url": "https://finance.yahoo.com/healthcare/articles/illumina-ilmn-raised-2026-outlook-150635427.html?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "summary": "Spyglass Capital Management LLC, an investment management firm, released its third-quarter investor letter for “Spyglass Growth Strategy”. The letter can be downloaded here. The Spyglass Growth Strategy decreased by 6.89% in the quarter, underperforming the Bloomberg Midcap Growth Index (-4.81%), th",
-        "ts": 1797865595.0,
-        "published_myt": "2026-12-21 23:06 MYT",
-        "previously_shown": false,
-        "score": 16.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
-        "url": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "summary": "Just because the market hasn’t panicked and capitulated entirely in the fourth quarter, don’t think a more severe drawdown won’t happen, warns Panmure Liberum strategist Joachim Klement.  The same pattern was observed in 1969.",
-        "ts": 1797865500.0,
-        "published_myt": "2026-12-21 23:05 MYT",
-        "previously_shown": false,
-        "score": 16.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-        "source": "CNBC Finance",
-        "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-        "ts": 1797536459.0,
-        "published_myt": "2026-12-18 03:40 MYT",
-        "previously_shown": false,
-        "score": 16.0,
         "impact": "HIGH IMPACT"
       },
       {
@@ -223,23 +179,34 @@
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "U.S. Dollar Index Eases Back After String of Weekly Gains",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0NzaE9yNUE3WndENkpVTUpkX3lfdnVWSHJVQmZGMWVwOGcxR3JIbHpkSml6MjVvd2ctSDZUcGFmVS1GWXdqSmJ0aFUwaUdFc0w0NGxlV0tRS3BSUzBwUmU1eFBvQ3k2b0ZYM21abHFtNFpQeTJlZXZxem9KUU1TaGk4N2JqQS12TTE4LUJadDVZLTJLQTVxVVJGZU1fa2d6QnFReVRqOXdXcGdHdHpGZzFiOS1rRDNrMkp5Y1A4ckFLOUk?oc=5",
+        "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+        "source": "Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5\" target=\"_blank\">Gold fal",
+        "ts": 1797864416.0,
+        "published_myt": "2026-12-21 22:46 MYT",
+        "previously_shown": false,
+        "score": 15.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Goldman Says It Is Uncertain Whether Oil Market Is in Surplus",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX09vUVlyZTJIV1NrMVdRSmNXWE0xeF9TTEMzR2FSc0p6ZVg2c0xhZ2h6VkhqeWVYaXh0czRTR0ZiaDl2bjltQnBabUJqTDNxM1Mya0NORy1oUHo0R04yRnpSYWZUanV2LWtJVmN6Ump1SmZGUTJkalZKcHJBbVVVdkJSMFJTZ0Zldm1GRWF3ZHVHcExUb3NvMDRwZjh1Q256RG1nczRtVmMwaXZzaEpfb0oxU1ZwYkdQRExF?oc=5",
         "source": "WSJ",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0NzaE9yNUE3WndENkpVTUpkX3lfdnVWSHJVQmZGMWVwOGcxR3JIbHpkSml6MjVvd2ctSDZUcGFmVS1GWXdqSmJ0aFUwaUdFc0w0NGxlV0tRS3BSUzBwUmU1eFBvQ3k2b0ZYM21abHFtNFpQeTJlZXZxem9KUU1TaGk4N2JqQS12TTE4LUJadDVZLTJLQTVxVVJGZU1fa2d6QnFReVRqOXdXcGdHdHpGZzFiOS1rRDNrMk",
-        "ts": 1797857220.0,
-        "published_myt": "2026-12-21 20:47 MYT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX09vUVlyZTJIV1NrMVdRSmNXWE0xeF9TTEMzR2FSc0p6ZVg2c0xhZ2h6VkhqeWVYaXh0czRTR0ZiaDl2bjltQnBabUJqTDNxM1Mya0NORy1oUHo0R04yRnpSYWZUanV2LWtJVmN6Ump1SmZGUTJkalZKcHJBbVVVdkJSMFJTZ0Zldm1GRWF3ZHVHcExUb3NvMDRwZjh1Q256RG1nczRtVmMwaXZzaEpfb0oxU1ZwYkdQRE",
+        "ts": 1797853512.0,
+        "published_myt": "2026-12-21 19:45 MYT",
         "previously_shown": false,
         "score": 15.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Stocks post gains as investors weigh AI, inflation risks",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-        "source": "Reuters",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5\" target=\"_blank\">Stocks post gains as investors weigh AI, inflatio",
-        "ts": 1797856579.0,
-        "published_myt": "2026-12-21 20:36 MYT",
+        "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
+        "source": "Bloomberg.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5\" t",
+        "ts": 1797847151.0,
+        "published_myt": "2026-12-21 17:59 MYT",
         "previously_shown": false,
         "score": 15.0,
         "impact": "HIGH IMPACT"
@@ -254,6 +221,39 @@
         "previously_shown": true,
         "score": 15.0,
         "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "source": "CNBC Economy",
+        "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+        "ts": 1797520191.0,
+        "published_myt": "2026-12-17 23:09 MYT",
+        "previously_shown": false,
+        "score": 15.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+        "source": "CNBC Finance",
+        "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+        "ts": 1797366866.0,
+        "published_myt": "2026-12-16 04:34 MYT",
+        "previously_shown": false,
+        "score": 15.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+        "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+        "source": "CNBC Economy",
+        "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+        "ts": 1797246452.0,
+        "published_myt": "2026-12-14 19:07 MYT",
+        "previously_shown": false,
+        "score": 15.0,
+        "impact": "HIGH IMPACT"
       }
     ],
     "notes": [
@@ -262,7 +262,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-21 23:55 MYT"
+    "fetched_at": "2026-12-21 23:56 MYT"
   },
   "sg_market": {
     "source": "yfinance (Yahoo)",
