@@ -1,0 +1,73 @@
+name: Update Financial Dashboard
+
+on:
+  schedule:
+    - cron: '55 6 * * *' # 6:55 AM MYT daily so fresh data is usually live by ~7:00 AM MYT
+      timezone: "Asia/Kuala_Lumpur"
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: 'Section to refresh'
+        required: false
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - us_data
+          - us_news
+          - sg_data
+          - sg_news
+          - my_data
+          - my_news
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+      - name: Install packages
+        run: uv pip install --system requests feedparser python-dotenv tzdata yfinance
+      - name: Fetch data and build dashboard
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          SCOPE="${{ inputs.scope || 'all' }}"
+          python financial_dashboard.py --scope "$SCOPE"
+          mkdir -p _site
+          cp dashboard.html _site/index.html
+          touch _site/.nojekyll
+          cp dashboard.html index.html
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: '_site'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+      - name: Save cache and snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if [ -f cache.json ]; then git add cache.json; fi
+          git diff --staged --quiet || git commit -m "Update financial dashboard (${{ inputs.scope || 'all' }})"
+          git push
