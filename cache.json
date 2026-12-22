@@ -468,19 +468,19 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFQ2SGhqdGp3ZWp1eVF2YUVYeDFFRGhTc1N6Y0Z4ZXo0YkxoUzZDQnQ0Ynh3SnkyYjlOQlBfOVIyTnJmZG5tVHAzUjQzUTJnMnBSb2IyZXFXMVJtU01pMmRXNU9kQ0wzc01KXzczcjA4b2MxSndLdlZ5UFhEOWNWRDk1UGxDcnZ4Z19NT0cwMHRrQWE1YTRuckZlTEhoekQ3cEoxWjVRQdIBrAFBVV95cUxQWGZFM1BZVV",
         "ts": 1797904259.0,
         "published_myt": "2026-12-22 09:50 MYT",
-        "previously_shown": false,
-        "score": 23.0,
+        "previously_shown": true,
+        "score": 20.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Bursa Malaysia rebounds on bargain hunting in financial stocks",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYjMycmJEcGZLdnNTckdGN18zNTRlbmpmQzcweWpjb1E4NFZmTDU1TGtnNXVaQjhlUjROYmszdXVFY0VxbWN2Z1F5MlZNVjZhSHplMm9oaVh1bzBMVmlyQkZJYmZFVE1neFlTbU5nQ2lJMGtWMUk0ZHVHSVlFaklBdlBWN0k0UEFRNnU3a2dNOGZZSkx2bEgybzk0cW8ydHQ3ckhKck9WeHFhcDZwQktHbS0xWEfSAboBQVVfeXFMT1AzRTRCUzdMTjROanBaUExGejBWWkE4LTVqblF1QTZpQXpsUkRjR1pxZS1rUGIwZWdPT1pLSU9JZ0NaeHhUVTlEQU1iMkNGRF9NVmR2TGh5TVJoeFRlOXJ0LXJaM2oxelBVNWx3RENKbVZyUk5vWXRuejJkVmVqQ2tHa2lWUFp5T3VGTFFTVkNBa2daeE02OWNNUXh5WTluRXJvb1FUb2IxU04yaERVSzZJVkVBRERvZUNB?oc=5",
-        "source": "NST Online",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNYjMycmJEcGZLdnNTckdGN18zNTRlbmpmQzcweWpjb1E4NFZmTDU1TGtnNXVaQjhlUjROYmszdXVFY0VxbWN2Z1F5MlZNVjZhSHplMm9oaVh1bzBMVmlyQkZJYmZFVE1neFlTbU5nQ2lJMGtWMUk0ZHVHSVlFaklBdlBWN0k0UEFRNnU3a2dNOGZZSkx2bEgybzk0cW8ydHQ3ckhKck9WeHFhcDZwQktHbS0xWEfSAboBQV",
-        "ts": 1797938904.0,
-        "published_myt": "2026-12-22 19:28 MYT",
+        "title": "Bursa Malaysia ends morning session lower as financial stocks slide",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV3JNa2RBeTY5Qkx1YWRGZUtwTzc2WTNrNlBNLWp4Szl4QWJaa2QyTkJlakNCM2UyMkpBay1JUXJxektybnpIb3VjLVctZjN1U2M1MWJKTUpVTDFiVjV3d3ZsZ0FCVHRjMUNqN0xUaDZaRGRrNF9kbGM0eXhuRG80VmE4eXhGU2c3VHlFRFFrdUUzQ2RnVTJwclV0bVhRQ1dwdzd5Ti1aVko0c0FMOWU2ZFNGMlNjeHFXQ1p0WEd6MUc0alJrUVlTag?oc=5",
+        "source": "The Star",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV3JNa2RBeTY5Qkx1YWRGZUtwTzc2WTNrNlBNLWp4Szl4QWJaa2QyTkJlakNCM2UyMkpBay1JUXJxektybnpIb3VjLVctZjN1U2M1MWJKTUpVTDFiVjV3d3ZsZ0FCVHRjMUNqN0xUaDZaRGRrNF9kbGM0eXhuRG80VmE4eXhGU2c3VHlFRFFrdUUzQ2RnVTJwclV0bVhRQ1dwdzd5Ti1aVko0c0FMOWU2ZFNGMlNjeHFXQ1",
+        "ts": 1797831000.0,
+        "published_myt": "2026-12-21 13:30 MYT",
         "previously_shown": false,
-        "score": 16.0,
+        "score": 14.5,
         "impact": "HIGH IMPACT"
       },
       {
@@ -490,63 +490,30 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tRDNRMWo3d2RQYUNIUUxyUnFGV2gzcm9BZWlNaldjbURmZ2FkZ3U3WWNLb2N3SFlHU2o5VTF1VWc1eVdBT3Q4OWthMUpKVjVI?oc=5\" target=\"_blank\">Bursa Malaysia approves CIB Development's ACE Market listing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Edge Malaysia</fo",
         "ts": 1797921806.0,
         "published_myt": "2026-12-22 14:43 MYT",
-        "previously_shown": false,
-        "score": 16.0,
+        "previously_shown": true,
+        "score": 13.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Bursa Malaysia's key index turns higher at mid-morning",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSmhIZTZ4WkVtS1pUbmpWSExDT1VXNFNSbTdOVGlHc013djVobzhDSDNybzJCLVZSU2FQN0R0U2NkUjVZcmlHNXI3QVg2RVpHSE9rSXdjcTRWeUFESlFoeHBsOWJkZXFJRklmMjl5OGhfbnFVLTg1S01sYWtaWEZnZkZEdjNTdFpPbmJOcWQ1U2RuWWs1U2FxbHF0ckRwb0dEd0RHZkpQc1MtbTNS0gGyAUFVX3lxTFBTU04ycjN6LThVZ1EwSTZBVF9QV255WEYyR1FEVTE4YU1tajRBaVpQQ25OU2QxUW1iUzJTMkhGWlNRYTN1bWJYY1BmWG5aTmxJSEliRkZQY0lHeTcydE81Zm4yREZiVk02V2JJN21OSnRMX3Q1WHZrWm9HcG54VXRLdHVKTmdDWlo4NmVtSENnZkRCUS1ESHZmWVpacjFYZFZrVUhRUktVc1dzaF90eHpTNHc?oc=5",
-        "source": "NST Online",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOSmhIZTZ4WkVtS1pUbmpWSExDT1VXNFNSbTdOVGlHc013djVobzhDSDNybzJCLVZSU2FQN0R0U2NkUjVZcmlHNXI3QVg2RVpHSE9rSXdjcTRWeUFESlFoeHBsOWJkZXFJRklmMjl5OGhfbnFVLTg1S01sYWtaWEZnZkZEdjNTdFpPbmJOcWQ1U2RuWWs1U2FxbHF0ckRwb0dEd0RHZkpQc1MtbTNS0gGyAUFVX3lxTFBTU0",
-        "ts": 1797911813.0,
-        "published_myt": "2026-12-22 11:56 MYT",
-        "previously_shown": false,
-        "score": 16.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Bursa Malaysia opens lower on early selling pressure",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEZPV2pVM0twLVd3WmV1b2lkNlRUMUdNc1hTT2lwTmxCcnpUOE1oQl9sNWo3WjBWMmpaWVJlazVMRjRkNDJzdUdEOUlrZTNLcU9oQWw5TFc0UHJoMDdLYTVVNnVUWXJkQzA3M21uT3dPeFNUdFdpdUVTSlZmU3NTbnpyNlNWSnY0Nk4tT2xYdTVDd3VfRV82YnQ0aF90YnFLbUhlcnpuZWp4bUXSAbABQVVfeXFMTzVCU1RPMExRWmxhQmsyZmRGM0RxbkhTRnFtYy1zZ0tRMlhkcnBUNEVhYXNHcHVVRGJGbXlXbnk2QkNNV1pEajRqeldtSGwxX3ctV3JaLTFvOHpQSXlxbHVZWW9ZMG1laFRPN2pOUzhvZzBaT0ttazhDYm9MSGxMTE1XcVF1aWZrcnJUWTQ3bng2dUFnZjFab1JXLUVjV0Jzc2lwX010TjVuOGNqa2c2SUo?oc=5",
-        "source": "NST Online",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEZPV2pVM0twLVd3WmV1b2lkNlRUMUdNc1hTT2lwTmxCcnpUOE1oQl9sNWo3WjBWMmpaWVJlazVMRjRkNDJzdUdEOUlrZTNLcU9oQWw5TFc0UHJoMDdLYTVVNnVUWXJkQzA3M21uT3dPeFNUdFdpdUVTSlZmU3NTbnpyNlNWSnY0Nk4tT2xYdTVDd3VfRV82YnQ0aF90YnFLbUhlcnpuZWp4bUXSAbABQVVfeXFMTzVCU1",
-        "ts": 1797818427.0,
-        "published_myt": "2026-12-21 10:00 MYT",
-        "previously_shown": false,
-        "score": 14.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "BNM: Gold retailer not authorised to accept deposits",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWG42OXdvN0FlUFRXNVNqWkpFM2E1QW9TYUxRNEFqeVhVOW8xcXhCS1o1QkdSWGJjbFJxQ3F5RWwzU2c3Vy1vWjBMV2JGVkNPc3F2UElxR3AxN0ZmZGVPaUtXSEpVcE1XZjk3VHdFR2VaWEpVeUg5WmV5TzR1ZU1NZlUyUURndlB0RFRIcnY5U3B5VnJjT0VUemNxSXpTU3Mw0gGmAUFVX3lxTE9RaksyUkNLQ2h0U245akFYTlFxTWh6WWNrT0ViQWdQUGR1MEVsV05fMFZ3YmV1VXJvSFIxMjhZYzJucXVCZjdDaU5iQWt6R3A2SEtVR0FmcVVfdUs2T2lOR21aVV9nM1F6YTRuR09FaU1BM0x0Q1otVEdvVm45bEc3bFJ0dUpyVEYwdkt4OWxvRHRZTE9QcjUzUDFzNU5aMzVCSXRxYVE?oc=5",
-        "source": "NST Online",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQWG42OXdvN0FlUFRXNVNqWkpFM2E1QW9TYUxRNEFqeVhVOW8xcXhCS1o1QkdSWGJjbFJxQ3F5RWwzU2c3Vy1vWjBMV2JGVkNPc3F2UElxR3AxN0ZmZGVPaUtXSEpVcE1XZjk3VHdFR2VaWEpVeUg5WmV5TzR1ZU1NZlUyUURndlB0RFRIcnY5U3B5VnJjT0VUemNxSXpTU3Mw0gGmAUFVX3lxTE9RaksyUkNLQ2h0U245ak",
-        "ts": 1797945485.0,
-        "published_myt": "2026-12-22 21:18 MYT",
-        "previously_shown": false,
-        "score": 12.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Malaysia shares fall, ringgit dips after BN pulled out of Anwar administration",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vaG1sdGd2bm9VUUJFTl93UzdDeUFQeks2TWJ5dzEyaTFITGh6WEd4LUlwMHgyNXVpZTlabkZRR0hjeFVUNFdpcnY0QjBzOHJn?oc=5",
+        "title": "Malaysia’s palm oil glut squeezes growers as mills cut buying",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uamt5b0pxbnlwV2toZm5leTcwblN3aXhNWXViWkY0RlFIN09jd0JURk11dkhNbTFlNmRSZ05Xa043R041d0k2LVdfdUJac0Ex?oc=5",
         "source": "The Edge Malaysia",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vaG1sdGd2bm9VUUJFTl93UzdDeUFQeks2TWJ5dzEyaTFITGh6WEd4LUlwMHgyNXVpZTlabkZRR0hjeFVUNFdpcnY0QjBzOHJn?oc=5\" target=\"_blank\">Malaysia shares fall, ringgit dips after BN pulled out of Anwar administration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The",
-        "ts": 1797833377.0,
-        "published_myt": "2026-12-21 14:09 MYT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uamt5b0pxbnlwV2toZm5leTcwblN3aXhNWXViWkY0RlFIN09jd0JURk11dkhNbTFlNmRSZ05Xa043R041d0k2LVdfdUJac0Ex?oc=5\" target=\"_blank\">Malaysia’s palm oil glut squeezes growers as mills cut buying</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Edge Malaysia</f",
+        "ts": 1797837143.0,
+        "published_myt": "2026-12-21 15:12 MYT",
         "previously_shown": false,
         "score": 12.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Ringgit opens higher on sustained demand, domestic developments in focus",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2FVWmRPbTZJOGZycS0xMTlxWUNzYkl5MFJDZmhLcFpuVnFoem9GdGtYOVlxbHZwSXB1aW1iY0xHSFgyenpHMXdjUmdRNHYzdko4Z0VNYWhYcGRQMWc5aWNXbEVhSjd2RlQxMEk2V0NxTkgydFl6eC1MT0x5eGZ1UjlmS3lBNjdwYjdxX3I3VFBkdVZRSWhMOG5UZXFDaWF0dTFwMGRiVnB4VGdpYWhJQmRNaEN1Z1RQYnZsZE1DMTMtWWozcWl1Mnpzems?oc=5",
+        "title": "Expanded 50-stock FBM KLCI stumbles at opening",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY3ZKWElkUFRNd09jWXh1R29wQy12blJUMmJndzB2UV9ndEJyZnpWRE82UmNPU2lSRkFudTh3VXN0bmlXLWg2MzRpS1U2V1lqcE1QcXN5UzVNYVJJcGFMRFA1cTJqOWJTb0hNVEVQbVo4V3Q2UnNXMjhGMERkREItTjlXd3htbnBuSlZzSVdSWlRaektwYnhzTTZLTWtKZXE5MU53S21Ea0hkamc?oc=5",
         "source": "The Star",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQS2FVWmRPbTZJOGZycS0xMTlxWUNzYkl5MFJDZmhLcFpuVnFoem9GdGtYOVlxbHZwSXB1aW1iY0xHSFgyenpHMXdjUmdRNHYzdko4Z0VNYWhYcGRQMWc5aWNXbEVhSjd2RlQxMEk2V0NxTkgydFl6eC1MT0x5eGZ1UjlmS3lBNjdwYjdxX3I3VFBkdVZRSWhMOG5UZXFDaWF0dTFwMGRiVnB4VGdpYWhJQmRNaEN1Z1RQYn",
-        "ts": 1797901380.0,
-        "published_myt": "2026-12-22 09:03 MYT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY3ZKWElkUFRNd09jWXh1R29wQy12blJUMmJndzB2UV9ndEJyZnpWRE82UmNPU2lSRkFudTh3VXN0bmlXLWg2MzRpS1U2V1lqcE1QcXN5UzVNYVJJcGFMRFA1cTJqOWJTb0hNVEVQbVo4V3Q2UnNXMjhGMERkREItTjlXd3htbnBuSlZzSVdSWlRaektwYnhzTTZLTWtKZXE5MU53S21Ea0hkamc?oc=5\" target=\"_bla",
+        "ts": 1797816960.0,
+        "published_myt": "2026-12-21 09:36 MYT",
         "previously_shown": false,
-        "score": 11.5,
+        "score": 12.0,
         "impact": "HIGH IMPACT"
       },
       {
@@ -561,12 +528,45 @@
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Malaysia inflation seen edging higher",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLV9qR2gzaFhiZ0JZNDAwUmd2aVpxclRJQU5PZXRqUXNNaHNQa0pZN3k5dC1ja0RWeldHYXl6ZW9DQzd1UjdUejJRUlJ2dGV3aG4tN0EwdC1NZGFDdjl0eUp3aWNKanJUNE5OY2FaV1RRdld6WExzSEU4SDUtbUZUWlBoRnc2RDgzcV9Sek53M2YyNEhoUDEtQ9IBngFBVV95cUxOVUJocGJFZFlUV1VxWTEzR1lDYURTY0dRM3lfalJsREs2Si0xRG5qOUJYVWdUZ1hYVVljVTZkSnZDMUJlOVRYVnY3WWRhaURKQWhKczNCZ3R5dW1wSk9MbUZPSVZwNjZwMjBlelZLdU5oanJLaWVRR25yc1NfOWtmbkE3dk5UejhmNDRzaFpCRlZKTkM3Ul9BV1ZNNFR1UQ?oc=5",
+        "title": "Bursa Malaysia opens lower on early selling pressure",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEZPV2pVM0twLVd3WmV1b2lkNlRUMUdNc1hTT2lwTmxCcnpUOE1oQl9sNWo3WjBWMmpaWVJlazVMRjRkNDJzdUdEOUlrZTNLcU9oQWw5TFc0UHJoMDdLYTVVNnVUWXJkQzA3M21uT3dPeFNUdFdpdUVTSlZmU3NTbnpyNlNWSnY0Nk4tT2xYdTVDd3VfRV82YnQ0aF90YnFLbUhlcnpuZWp4bUXSAbABQVVfeXFMTzVCU1RPMExRWmxhQmsyZmRGM0RxbkhTRnFtYy1zZ0tRMlhkcnBUNEVhYXNHcHVVRGJGbXlXbnk2QkNNV1pEajRqeldtSGwxX3ctV3JaLTFvOHpQSXlxbHVZWW9ZMG1laFRPN2pOUzhvZzBaT0ttazhDYm9MSGxMTE1XcVF1aWZrcnJUWTQ3bng2dUFnZjFab1JXLUVjV0Jzc2lwX010TjVuOGNqa2c2SUo?oc=5",
         "source": "NST Online",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOLV9qR2gzaFhiZ0JZNDAwUmd2aVpxclRJQU5PZXRqUXNNaHNQa0pZN3k5dC1ja0RWeldHYXl6ZW9DQzd1UjdUejJRUlJ2dGV3aG4tN0EwdC1NZGFDdjl0eUp3aWNKanJUNE5OY2FaV1RRdld6WExzSEU4SDUtbUZUWlBoRnc2RDgzcV9Sek53M2YyNEhoUDEtQ9IBngFBVV95cUxOVUJocGJFZFlUV1VxWTEzR1lDYURTY0",
-        "ts": 1797737867.0,
-        "published_myt": "2026-12-20 11:37 MYT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEZPV2pVM0twLVd3WmV1b2lkNlRUMUdNc1hTT2lwTmxCcnpUOE1oQl9sNWo3WjBWMmpaWVJlazVMRjRkNDJzdUdEOUlrZTNLcU9oQWw5TFc0UHJoMDdLYTVVNnVUWXJkQzA3M21uT3dPeFNUdFdpdUVTSlZmU3NTbnpyNlNWSnY0Nk4tT2xYdTVDd3VfRV82YnQ0aF90YnFLbUhlcnpuZWp4bUXSAbABQVVfeXFMTzVCU1",
+        "ts": 1797818427.0,
+        "published_myt": "2026-12-21 10:00 MYT",
+        "previously_shown": true,
+        "score": 11.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "MEDIA NOTIFICATION 17 December 2026 CHANGE OF NAME: TURIYA BERHAD TO EURASIA INTEGRATED BERHAD Bursa Malaysia Berhad (Bursa Mala",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOM29JdzlmZkp6VTZCU2h3ODZsV1hCYllLOU1XVHRHcGtzal95Ui1mUGNMUmV2RnplYmJteVUwWUI0T0NLTXVNMG05RzdGeWNJS1NoWmM4U3BOWVNPTWczNzVwNzBJb1NOSnlPZUJQMmRTaDQ3SV9wdTN5VTBuMFhkVE5PSDhrWUd4YktJWURXS2cxQkFMM2dMZVJvR2JHVERzTG9KdlpmTEFqeGphOHU3ODlFVkpUSExkXzYtZFNxR1JLUFRGWTAxeFpPLVo3OW9sZzNhaTIydHkyM2VVemFUdmJzU2xaTUtRNHYwTjVIS1FGMktVMHJMVi1IRlJLYktIQWlKVjVXaUNKT3NCTzV3Zjhic0Rhdw?oc=5",
+        "source": "Bursa Malaysia",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgJBVV95cUxOM29JdzlmZkp6VTZCU2h3ODZsV1hCYllLOU1XVHRHcGtzal95Ui1mUGNMUmV2RnplYmJteVUwWUI0T0NLTXVNMG05RzdGeWNJS1NoWmM4U3BOWVNPTWczNzVwNzBJb1NOSnlPZUJQMmRTaDQ3SV9wdTN5VTBuMFhkVE5PSDhrWUd4YktJWURXS2cxQkFMM2dMZVJvR2JHVERzTG9KdlpmTEFqeGphOHU3ODlFVkpUSExkXz",
+        "ts": 1797499057.0,
+        "published_myt": "2026-12-17 17:17 MYT",
+        "previously_shown": false,
+        "score": 11.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Bursa Malaysia ranks 42nd globally in sustainable growth",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUhIOGJxWG5lMV9QTUF4OGZxVXJQVGNQWGlhQk81LWgydDkzTTJIVVhXeFBtb2w4U1lkellQX21XM3RjaHRRSVVlNmZwNWVna25oVGF6dERucHBteERuLW96VkhvWUI1bGhGbXc3dk94ZXpwY09VcFNrMk1ldlFmZVNtVlJhTktwOU9CZmZpczNrNzlFQ3FIY08ybE1QVFd6SWJteW5fdGxDVmhnLUdnVtIBtgFBVV95cUxNdHNUeWVfd3BJdkprYk1Ud1dHZjR5WFkzTnVsMXhJZ1JoUTVtQVZTM1ZFekVaQ0F3ZzNrY2N1cUtpWlYzQlZPUUdKTW1kVDI4ZE15TEtYcU9kbFpmeDlmZ2J3YWw5NkZTX0prRldwbUVJS0lXTGVsSXJXdGVCc3luUlBOYjB4N1k2REFJVlNic1FfSEhLQkxSY3FzdEliNFlQaWo3VjJteDhrTWRGbGR3YWhQWFJNZw?oc=5",
+        "source": "NST Online",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUhIOGJxWG5lMV9QTUF4OGZxVXJQVGNQWGlhQk81LWgydDkzTTJIVVhXeFBtb2w4U1lkellQX21XM3RjaHRRSVVlNmZwNWVna25oVGF6dERucHBteERuLW96VkhvWUI1bGhGbXc3dk94ZXpwY09VcFNrMk1ldlFmZVNtVlJhTktwOU9CZmZpczNrNzlFQ3FIY08ybE1QVFd6SWJteW5fdGxDVmhnLUdnVtIBtgFBVV95cU",
+        "ts": 1797460209.0,
+        "published_myt": "2026-12-17 06:30 MYT",
+        "previously_shown": false,
+        "score": 11.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Bank Negara Malaysia Extends the Qualified Resident Investor Programme until 30 June 2033",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMm54LWZUX0dFRE5xLUF5ZzNpc2FXTWlpUkU1WHh3bndjR0stOUdUTThHbTltMmRMb3hzYmdUNU9FdUxzUDhRYkl6MkRDSXo0NkNSRXhtNjR0NHBUVHBURUc2WGVoYUtXZ0x3UmlqRlY3QVJjWWdBSWxCUG9fcWZZQzNEUjlCMFluVnB3VWstZUpjbjdaUmpxc2t3ZFNYaDdEMjJJeWlVTDZmMUdtcm1pTTlHVXJncGpsOVE?oc=5",
+        "source": "Bank Negara Malaysia",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQMm54LWZUX0dFRE5xLUF5ZzNpc2FXTWlpUkU1WHh3bndjR0stOUdUTThHbTltMmRMb3hzYmdUNU9FdUxzUDhRYkl6MkRDSXo0NkNSRXhtNjR0NHBUVHBURUc2WGVoYUtXZ0x3UmlqRlY3QVJjWWdBSWxCUG9fcWZZQzNEUjlCMFluVnB3VWstZUpjbjdaUmpxc2t3ZFNYaDdEMjJJeWlVTDZmMUdtcm1pTTlHVXJncGpsOV",
+        "ts": 1797390427.0,
+        "published_myt": "2026-12-16 11:07 MYT",
         "previously_shown": false,
         "score": 11.0,
         "impact": "HIGH IMPACT"
@@ -576,6 +576,6 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-23 07:24 MYT"
+    "fetched_at": "2026-12-23 07:45 MYT"
   }
 }
